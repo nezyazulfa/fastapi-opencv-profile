@@ -1,0 +1,46 @@
+{% extends "base.html" %}
+
+{% block title %}Hasil Array RGB{% endblock %}
+
+{% block content %}
+<div class="container mt-2">
+    <h2 class="text-center">Gambar yang Diunggah</h2>
+    <div class="text-center mb-5">
+        <img src="{{ image_path }}" alt="Hasil Unggahan" class="img-fluid rounded shadow-lg" style="max-height: 400px;" />
+    </div>
+
+    <h2 class="text-center mb-3">Data Array RGB</h2>
+    <div class="row">
+        <div class="col-md-4">
+            <div class="card border-danger mb-3">
+                <div class="card-header bg-danger text-white">Channel Merah (R)</div>
+                <div class="card-body">
+                    <pre style="max-height: 300px; overflow-y: auto; font-size: 0.8rem;">{{ rgb_array['R'] }}</pre>
+                </div>
+            </div>
+        </div>
+
+        <div class="col-md-4">
+            <div class="card border-success mb-3">
+                <div class="card-header bg-success text-white">Channel Hijau (G)</div>
+                <div class="card-body">
+                    <pre style="max-height: 300px; overflow-y: auto; font-size: 0.8rem;">{{ rgb_array['G'] }}</pre>
+                </div>
+            </div>
+        </div>
+
+        <div class="col-md-4">
+            <div class="card border-primary mb-3">
+                <div class="card-header bg-primary text-white">Channel Biru (B)</div>
+                <div class="card-body">
+                    <pre style="max-height: 300px; overflow-y: auto; font-size: 0.8rem;">{{ rgb_array['B'] }}</pre>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div class="text-center mt-4 pb-5">
+        <a href="/" class="btn btn-secondary btn-lg">Unggah Gambar Lain</a>
+    </div>
+</div>
+{% endblock %}
